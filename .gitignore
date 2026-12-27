@@ -1,0 +1,9 @@
+# The 5.5 MB World Bank workbook is re-downloadable; see src/fetch_data.py
+data/raw/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
