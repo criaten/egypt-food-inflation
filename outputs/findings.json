@@ -1,0 +1,395 @@
+{
+  "window": {
+    "start": "2022-01",
+    "end": "2024-09"
+  },
+  "coverage": {
+    "headline_last_month": "2024-09",
+    "food_last_month": "2024-09",
+    "core_last_month": "2025-01"
+  },
+  "price_level": {
+    "index_level_2022_01": {
+      "headline": 118.1,
+      "food": 111.0,
+      "core": 113.8
+    },
+    "cumulative_change_pct": {
+      "headline": 95.9,
+      "food": 165.5,
+      "core": 100.7
+    },
+    "multiple_of_jan_2022_price": {
+      "headline": 1.96,
+      "food": 2.65,
+      "core": 2.01
+    },
+    "egp_1000_basket_value_in_2024_09": {
+      "headline": 1959,
+      "food": 2655,
+      "core": 2007
+    },
+    "food_minus_headline_pp": 69.6
+  },
+  "peaks": {
+    "headline": {
+      "peak_yoy_pct": 37.9,
+      "peak_month": "2023-09"
+    },
+    "food": {
+      "peak_yoy_pct": 73.6,
+      "peak_month": "2023-09"
+    },
+    "core": {
+      "peak_yoy_pct": 40.9,
+      "peak_month": "2023-07"
+    }
+  },
+  "food_lead": {
+    "months_compared": 33,
+    "months_food_above_headline": 33,
+    "months_food_above_headline_pct": 100.0,
+    "average_gap_pp": 16.4,
+    "widest_gap_pp": 35.7,
+    "widest_gap_month": "2023-09",
+    "pre_2022_months_food_above_headline_pct": 66.7,
+    "pre_2022_average_yoy": {
+      "headline": 11.3,
+      "food": 12.8
+    }
+  },
+  "momentum": {
+    "months_with_move_above_2pct": 13,
+    "months_in_window": 33,
+    "average_monthly_move_pct": 2.11,
+    "median_monthly_move_pct": 1.63,
+    "largest_headline_months": [
+      {
+        "month": "2024-02",
+        "mm_pct": 11.3
+      },
+      {
+        "month": "2023-02",
+        "mm_pct": 6.5
+      },
+      {
+        "month": "2016-11",
+        "mm_pct": 4.9
+      }
+    ],
+    "largest_food_months": [
+      {
+        "month": "2024-02",
+        "mm_pct": 16.7
+      },
+      {
+        "month": "2023-02",
+        "mm_pct": 14.4
+      },
+      {
+        "month": "2023-01",
+        "mm_pct": 10.1
+      }
+    ],
+    "seasonality_by_calendar_month": [
+      {
+        "period": "2010-2021",
+        "month": 1,
+        "mean": 0.93,
+        "median": 0.67,
+        "count": 11
+      },
+      {
+        "period": "2010-2021",
+        "month": 2,
+        "mean": 1.01,
+        "median": 0.82,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 3,
+        "mean": 1.03,
+        "median": 0.91,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 4,
+        "mean": 1.03,
+        "median": 1.1,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 5,
+        "mean": 0.62,
+        "median": 0.33,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 6,
+        "mean": 0.49,
+        "median": 0.42,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 7,
+        "mean": 1.55,
+        "median": 1.04,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 8,
+        "mean": 1.07,
+        "median": 1.1,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 9,
+        "mean": 1.31,
+        "median": 1.24,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 10,
+        "mean": 1.43,
+        "median": 1.47,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 11,
+        "mean": 0.3,
+        "median": -0.11,
+        "count": 12
+      },
+      {
+        "period": "2010-2021",
+        "month": 12,
+        "mean": -0.26,
+        "median": -0.18,
+        "count": 12
+      },
+      {
+        "period": "2022-2024",
+        "month": 1,
+        "mean": 2.38,
+        "median": 1.63,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 2,
+        "mean": 6.49,
+        "median": 6.52,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 3,
+        "mean": 1.98,
+        "median": 2.25,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 4,
+        "mean": 1.99,
+        "median": 1.66,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 5,
+        "mean": 1.02,
+        "median": 1.03,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 6,
+        "mean": 1.17,
+        "median": 1.56,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 7,
+        "mean": 1.19,
+        "median": 1.33,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 8,
+        "mean": 1.49,
+        "median": 1.58,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 9,
+        "mean": 1.89,
+        "median": 1.95,
+        "count": 3
+      },
+      {
+        "period": "2022-2024",
+        "month": 10,
+        "mean": 1.8,
+        "median": 1.8,
+        "count": 2
+      },
+      {
+        "period": "2022-2024",
+        "month": 11,
+        "mean": 1.79,
+        "median": 1.79,
+        "count": 2
+      },
+      {
+        "period": "2022-2024",
+        "month": 12,
+        "mean": 1.74,
+        "median": 1.74,
+        "count": 2
+      }
+    ],
+    "quietest_months_pre_crisis": [
+      12,
+      11
+    ],
+    "dearest_months_pre_crisis": [
+      7,
+      10
+    ]
+  },
+  "regional": {
+    "window": "2022-01 to 2024-09",
+    "countries": 12,
+    "egypt_food_rank": 2,
+    "egypt_gap_rank": 1,
+    "egypt_food_cum_pct": 165.5,
+    "egypt_headline_cum_pct": 95.9,
+    "next_highest_food": {
+      "country": "Turkey",
+      "food_cum_pct": 256.7
+    },
+    "table": [
+      {
+        "iso3": "TUR",
+        "country": "Turkey",
+        "headline_cum_pct": 231.0,
+        "food_cum_pct": 256.7,
+        "gap_pp": 25.7,
+        "food_rank": 1,
+        "gap_rank": 2
+      },
+      {
+        "iso3": "EGY",
+        "country": "Egypt",
+        "headline_cum_pct": 95.9,
+        "food_cum_pct": 165.5,
+        "gap_pp": 69.6,
+        "food_rank": 2,
+        "gap_rank": 1
+      },
+      {
+        "iso3": "TUN",
+        "country": "Tunisia",
+        "headline_cum_pct": 24.1,
+        "food_cum_pct": 37.3,
+        "gap_pp": 13.2,
+        "food_rank": 3,
+        "gap_rank": 3
+      },
+      {
+        "iso3": "DZA",
+        "country": "Algeria",
+        "headline_cum_pct": 21.8,
+        "food_cum_pct": 30.6,
+        "gap_pp": 8.8,
+        "food_rank": 4,
+        "gap_rank": 6
+      },
+      {
+        "iso3": "MAR",
+        "country": "Morocco",
+        "headline_cum_pct": 13.5,
+        "food_cum_pct": 26.0,
+        "gap_pp": 12.5,
+        "food_rank": 5,
+        "gap_rank": 4
+      },
+      {
+        "iso3": "KWT",
+        "country": "Kuwait",
+        "headline_cum_pct": 8.5,
+        "food_cum_pct": 16.5,
+        "gap_pp": 8.1,
+        "food_rank": 6,
+        "gap_rank": 7
+      },
+      {
+        "iso3": "BHR",
+        "country": "Bahrain",
+        "headline_cum_pct": 2.1,
+        "food_cum_pct": 11.9,
+        "gap_pp": 9.8,
+        "food_rank": 7,
+        "gap_rank": 5
+      },
+      {
+        "iso3": "ARE",
+        "country": "United Arab Emirates",
+        "headline_cum_pct": 7.5,
+        "food_cum_pct": 9.8,
+        "gap_pp": 2.4,
+        "food_rank": 8,
+        "gap_rank": 9
+      },
+      {
+        "iso3": "OMN",
+        "country": "Oman",
+        "headline_cum_pct": 2.0,
+        "food_cum_pct": 7.9,
+        "gap_pp": 5.9,
+        "food_rank": 9,
+        "gap_rank": 8
+      },
+      {
+        "iso3": "SAU",
+        "country": "Saudi Arabia",
+        "headline_cum_pct": 6.0,
+        "food_cum_pct": 5.6,
+        "gap_pp": -0.4,
+        "food_rank": 10,
+        "gap_rank": 10
+      },
+      {
+        "iso3": "JOR",
+        "country": "Jordan",
+        "headline_cum_pct": 6.8,
+        "food_cum_pct": 3.8,
+        "gap_pp": -3.0,
+        "food_rank": 11,
+        "gap_rank": 11
+      },
+      {
+        "iso3": "QAT",
+        "country": "Qatar",
+        "headline_cum_pct": 7.0,
+        "food_cum_pct": 0.9,
+        "gap_pp": -6.1,
+        "food_rank": 12,
+        "gap_rank": 12
+      }
+    ]
+  }
+}
